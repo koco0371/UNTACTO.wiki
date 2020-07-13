@@ -1,1 +1,0 @@
-[키오스크 프로토타이핑](https://ovenapp.io/project/pvFvqZlpatToSJZY0N3ZufBgyUnteI2f#HTKlt)
